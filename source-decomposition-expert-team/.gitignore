@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+__pycache__/
+*.pyc
+pi-tour
+trendradar-tour
+
+# Claude Code 会话状态（机器本地，勿提交）
+.claude/

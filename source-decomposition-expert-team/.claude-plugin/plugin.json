@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "source-tour",
+  "version": "0.1.0",
+  "description": "Turn a large codebase into a progressive, chapter-by-chapter source tour for human readers. Survey builds the map and outline, then chapters are produced in clean-context batches with mechanical verification.",
+  "author": {
+    "name": "Chen Yu"
+  },
+  "keywords": [
+    "source-code",
+    "documentation",
+    "codebase",
+    "learning-docs",
+    "multi-agent"
+  ],
+  "skills": [
+    "./skills/source-tour"
+  ],
+  "workflows": [
+    "./workflows"
+  ]
+}
